@@ -1,3 +1,17 @@
+/*
+ * HERMES — Optical Communication Prototype
+ * Copyright (c) 2026 theONcompany (Oliver Batista Hansen, Nikolai Emil Tataru Kjaer & Felix Jörg Streichhahn GbR)
+ * All rights reserved.
+ *
+ * Author: Nikolai Emil Tataru Kjaer
+ * Project: https://github.com/Nikolai2008/HERMES-Optical-communication-link
+
+ */
+
+
+
+ 
+
 # HERMES - Optical Communication Prototype
 
 HERMES is an ESP32 based optical communication prototype that send short text messages between two boards.
