@@ -1,10 +1,10 @@
 /*
  * HERMES — Optical Communication Prototype
- * Copyright (c) 2026 YOUR NAME
+ * Copyright (c) 2026 theONcompany (Oliver Batista Hansen, Nikolai Emil Tataru Kjaer & Felix Jörg Streichhahn GbR)
  * All rights reserved.
  *
- * Author: YOUR NAME
- * Project: https://github.com/YOUR-USERNAME/hermes
+ * Author: Nikolai Emil Tataru Kjaer
+ * Project: https://github.com/Nikolai2008/HERMES-Optical-communication-link
  */
 
 
