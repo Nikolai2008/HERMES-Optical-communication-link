@@ -1,3 +1,17 @@
+/*
+ * HERMES — Optical Communication Prototype
+ * Copyright (c) 2026 YOUR NAME
+ * All rights reserved.
+ *
+ * Author: YOUR NAME
+ * Project: https://github.com/YOUR-USERNAME/hermes
+ */
+
+
+
+
+
+
 #pragma once
 #include <stdint.h>
 #include <stddef.h>
