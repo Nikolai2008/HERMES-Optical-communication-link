@@ -3,9 +3,9 @@
 #include "esp32-hal-rmt.h"
 #include "decoder.h"
 
-// Set NODE_A false for the second board. Only A initiates messages.
+// Set NODE_A false for the second board. Board A is the one connected to your PC. For board B set "ARES_NODE_A 0
 #ifndef ARES_NODE_A
-#define ARES_NODE_A 0
+#define ARES_NODE_A 1
 #endif
 constexpr bool NODE_A = ARES_NODE_A;
 constexpr int TX_PIN = 3, RX_PIN = 4;
